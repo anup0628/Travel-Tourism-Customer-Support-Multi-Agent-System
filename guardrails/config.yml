@@ -1,0 +1,16 @@
+models:
+  - type: main
+    engine: openai
+    model: nvidia/nemotron-3.5-super-vl:free
+    api_key_env_var: OPENROUTER_API_KEY
+    parameters:
+      base_url: https://openrouter.ai/api/v1
+
+rails:
+  input:
+    flows:
+      - self check input
+
+  output:
+    flows:
+      - self check output
